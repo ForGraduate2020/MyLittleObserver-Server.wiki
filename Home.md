@@ -13,3 +13,7 @@ BASE URL : http://ec2-15-165-113-25.ap-northeast-2.compute.amazonaws.com:8080
 - 기계
   - [기계 등록](https://github.com/ForGraduate2020/MyLittleObserver-Server/wiki/기계-등록) 
   - [기계의 모든 알람 조회](https://github.com/ForGraduate2020/MyLittleObserver-Server/wiki/기계의-모든-알람-조회) 
+
+- 알람
+  - [알람 등록](https://github.com/ForGraduate2020/MyLittleObserver-Server/wiki/기계-등록) 
+  - [알람 조회](https://github.com/ForGraduate2020/MyLittleObserver-Server/wiki/조회-등록) 
