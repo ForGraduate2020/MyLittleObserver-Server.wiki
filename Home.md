@@ -11,4 +11,4 @@ BASE URL : http://ec2-15-165-113-25.ap-northeast-2.compute.amazonaws.com:8080
   - [모든 유저와 유저의 모든 기계 조회](https://github.com/ForGraduate2020/MyLittleObserver-Server/wiki/모든-유저와-유저의-모든-기계-조회)
 
 - 기계
-  - [회원가입](https://github.com/ForGraduate2020/MyLittleObserver-Server/wiki/회원가입) 
+  - [기계의 모든 알람 조회](https://github.com/ForGraduate2020/MyLittleObserver-Server/wiki/기계의-모든-알람-조회) 
