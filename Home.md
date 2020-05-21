@@ -20,3 +20,4 @@ BASE URL : http://ec2-15-165-113-25.ap-northeast-2.compute.amazonaws.com:8080
 
 - 파일
   - [파일 업로드](https://github.com/ForGraduate2020/MyLittleObserver-Server/wiki/파일-업로드) 
+  - [파일 다운로드 URL 조회](https://github.com/ForGraduate2020/MyLittleObserver-Server/wiki/파일-다운로드-URL-조회) 
